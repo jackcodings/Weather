@@ -1,6 +1,8 @@
+style.css
+
 * {
   box-sizing: border-box;
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: sans-serif;
 }
 
 body {
@@ -70,3 +72,4 @@ button:hover {
   margin-top: 1rem;
   font-size: 0.9rem;
 }
+
